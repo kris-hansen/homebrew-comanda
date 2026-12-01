@@ -5,21 +5,21 @@
 class Comanda < Formula
   desc "Chain of Models and Actions - declarative LLM workflow orchestration"
   homepage "https://github.com/kris-hansen/comanda"
-  version "0.0.259"
+  version "0.0.260"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/kris-hansen/comanda/releases/download/v0.0.259/comanda-darwin-amd64.tar.gz"
-      sha256 "439c5b2ed3c2700986cb87aad6fc404ba8c635f1470554ff794ae2de570eb3ff"
+      url "https://github.com/kris-hansen/comanda/releases/download/v0.0.260/comanda-darwin-amd64.tar.gz"
+      sha256 "b5805d7012f5417d5374973e26ab0d9cd531f9f261dddc47de9fbe26a6d01646"
 
       define_method(:install) do
         bin.install "comanda"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/kris-hansen/comanda/releases/download/v0.0.259/comanda-darwin-arm64.tar.gz"
-      sha256 "75e4926d28d60e3d6f5270f69cb179b1e03e1733911de5a1d9055f1792fc4500"
+      url "https://github.com/kris-hansen/comanda/releases/download/v0.0.260/comanda-darwin-arm64.tar.gz"
+      sha256 "d904c57fc72e472e8028b35d5ba4834d0134544cae4a5e264f1764910bcd8136"
 
       define_method(:install) do
         bin.install "comanda"
@@ -29,15 +29,15 @@ class Comanda < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/kris-hansen/comanda/releases/download/v0.0.259/comanda-linux-amd64.tar.gz"
-      sha256 "1dfff9ba18c19df123941aef2e580bc0e2fa529139897e42f1c91562398d7e79"
+      url "https://github.com/kris-hansen/comanda/releases/download/v0.0.260/comanda-linux-amd64.tar.gz"
+      sha256 "93cc607496ea9038fbab8da52f8d46482d0052e02ec4dabaf6bee4381185c231"
       define_method(:install) do
         bin.install "comanda"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/kris-hansen/comanda/releases/download/v0.0.259/comanda-linux-arm64.tar.gz"
-      sha256 "c9c45dcaa978f33f1de3b696acd037e48c05c21e004f6bc5f6ce8c9be84c07b0"
+      url "https://github.com/kris-hansen/comanda/releases/download/v0.0.260/comanda-linux-arm64.tar.gz"
+      sha256 "6b415ba38c55dfd779e20d4b01d9318ec6d92e02411a1740149b7bba74f8783d"
       define_method(:install) do
         bin.install "comanda"
       end
